@@ -1,285 +1,265 @@
 # 🔥 Trending di Indonesia
 
-**Semua tren penelusuran Google Trends Indonesia** (24 jam terakhir, 262 entri — seluruh halaman paging, bukan hanya 25 besar) — diperbarui otomatis **setiap 2 jam** langsung dari [Google Trends](https://trends.google.com/trending?geo=ID).
+**Semua tren penelusuran Google Trends Indonesia** (24 jam terakhir, 242 entri — seluruh halaman paging, bukan hanya 25 besar) — diperbarui otomatis **setiap 2 jam** langsung dari [Google Trends](https://trends.google.com/trending?geo=ID).
 
-> 🕒 **Terakhir diperbarui: 04 Desember 2026, 01:29 WIB**
+> 🕒 **Terakhir diperbarui: 04 Desember 2026, 03:29 WIB**
 
 ## 🏆 Tren Paling Panas
 
 | | Tren | Volume | Kenaikan |
 |---|---|---|---|
-| 🥇 | **newcastle vs man utd** | 200 rb+ | ▲ 1.000% |
-| 🥈 | **klasemen fc barcelona vs atlético madrid** | 100 rb+ | ▲ 1.000% |
-| 🥉 | **klasemen real sociedad vs real madrid** | 100 rb+ | ▲ 1.000% |
+| 🥇 | **klasemen fc barcelona vs atlético madrid** | 100 rb+ | ▲ 1.000% |
+| 🥈 | **klasemen newcastle vs manchester united f.c.** | 100 rb+ | ▲ 1.000% |
+| 🥉 | **juventus vs sassuolo** | 5 rb+ | ▲ 1.000% |
 
-*Total volume penelusuran gabungan: ±41.138+ penelusuran*
+*Total volume penelusuran gabungan: ±42.177+ penelusuran*
 
-## 📋 Daftar Lengkap 262 Tren
+## 📋 Daftar Lengkap 242 Tren
 
 | # | Tren | Volume Penelusuran | Kenaikan | Aktif Sejak | Kueri Terkait |
 |---|---|---|---|---|---|
-| 1 | **newcastle vs man utd** | 200 rb+ | 1.000% | 23 jam yang lalu | klasemen newcastle vs manchester united f.c., liga inggris |
-| 2 | **klasemen fc barcelona vs atlético madrid** | 100 rb+ | 1.000% | 21 jam yang lalu | klasemen la liga, liga spanyol, hasil liga spanyol |
-| 3 | **klasemen real sociedad vs real madrid** | 100 rb+ | 1.000% | 23 jam yang lalu | jadwal liga spanyol, klasemen real madrid |
-| 4 | **klasemen brentford vs arsenal** | 20 rb+ | 1.000% | 20 jam yang lalu | arsenal, jadwal liga inggris, arsenal vs |
-| 5 | **eintracht frankfurt vs dortmund** | 20 rb+ | 1.000% | 23 jam yang lalu | dortmund, borussia dortmund |
-| 6 | **airlangga hartarto** | 10 rb+ | 1.000% | 12 jam yang lalu | – |
-| 7 | **atlético paso vs sevilla** | 2 rb+ | 1.000% | 30 menit yang lalu | sevilla |
-| 8 | **banjir di provinsi riau bagian tengah** | 5 rb+ | 700% | 12 jam yang lalu | – |
-| 9 | **pencairan bsu** | 10 rb+ | 1.000% | 9 jam yang lalu | kapan bsu cair, cek bsu 2026 |
-| 10 | **darurat** | 5 rb+ | 1.000% | 6 jam yang lalu | – |
-| 11 | **sjafrie sjamsoeddin** | 2 rb+ | 700% | 8 jam yang lalu | – |
-| 12 | **al ahli vs al sadd** | 1 rb+ | 1.000% | 3 jam yang lalu | – |
-| 13 | **tottenham vs fulham** | 2 rb+ | 200% | 11 jam yang lalu | jadwal bola hari ini |
-| 14 | **juventus vs sassuolo** | 1 rb+ | 200% | 9 jam yang lalu | – |
-| 15 | **jokowi** | 5 rb+ | 200% | 7 jam yang lalu | ova emilia, joko widodo |
-| 16 | **btc** | 2 rb+ | 600% | 8 jam yang lalu | bitcoin hari ini |
-| 17 | **film pengabdi setan 3** | 500+ | 500% | 2 jam yang lalu | – |
-| 18 | **infinity vision** | 1 rb+ | 300% | 4 jam yang lalu | doomsday release date |
-| 19 | **btc usd** | 2 rb+ | 600% | 8 jam yang lalu | btc to usd, btc to idr |
-| 20 | **dinamo zagreb** | 500+ | 400% | 1 jam yang lalu | rijeka vs dinamo zagreb |
-| 21 | **al hilal** | 500+ | 1.000% | 50 menit yang lalu | – |
-| 22 | **al-jazira vs al ain** | 1 rb+ | 700% | 3 jam yang lalu | al wasl |
-| 23 | **klasemen al ahli doha vs al sadd** | 500+ | 900% | 20 menit yang lalu | al ahli doha, al sadd |
-| 24 | **doomsday** | 1 rb+ | 200% | 1 jam yang lalu | avengers doomsday |
-| 25 | **göztepe vs erciyes 38** | 200+ | 700% | 30 menit yang lalu | – |
-| 26 | **klasemen chelsea vs crystal palace** | 20 rb+ | 1.000% | 21 jam yang lalu | chelsea, chelsea vs palace, crystal palace |
-| 27 | **cinema xxi** | 2 rb+ | 100% | 12 jam yang lalu | xxi cinema, cinema 21, bioskop |
-| 28 | **klasemen liverpool vs sunderland** | 20 rb+ | 1.000% | 21 jam yang lalu | liverpool, liverpool vs, bradley barcola |
-| 29 | **guardian** | 1 rb+ | 100% | 13 jam yang lalu | – |
-| 30 | **brasil u-17 vs maroko u-17** | 1 rb+ | 200% | 3 jam yang lalu | piala dunia u-17 |
-| 31 | **barcelona vs atlético** | 50 rb+ | 1.000% | 22 jam yang lalu | barcelona |
-| 32 | **getafe** | 200+ | 600% | 10 menit yang lalu | real avila |
-| 33 | **aris limassol** | 200+ | 200% | 1 jam yang lalu | – |
-| 34 | **tim nasional u-17 spanyol vs republik irlandia u-17** | 200+ | 200% | 2 jam yang lalu | – |
-| 35 | **utrecht** | 200+ | 200% | 1 jam yang lalu | – |
-| 36 | **malaga** | 200+ | 200% | 1 jam yang lalu | – |
-| 37 | **dune** | 500+ | 100% | 8 jam yang lalu | – |
-| 38 | **kapolres bengkayang** | 2 rb+ | 400% | 4 jam yang lalu | polres bengkayang, bengkayang |
-| 39 | **tottenham** | 200+ | 400% | 40 menit yang lalu | – |
-| 40 | **real zaragoza** | 200+ | 100% | 3 jam yang lalu | – |
-| 41 | **konami** | 500+ | 100% | 10 jam yang lalu | – |
-| 42 | **emmen vs utrecht** | 100+ | 300% | 10 menit yang lalu | – |
-| 43 | **tix** | 500+ | 100% | 13 jam yang lalu | – |
-| 44 | **nk celje** | 200+ | 100% | 1 jam yang lalu | – |
-| 45 | **roda jc** | 200+ | 75% | 2 jam yang lalu | – |
-| 46 | **levski sofia** | 200+ | 100% | 1 jam yang lalu | – |
-| 47 | **servette** | 200+ | 100% | 1 jam yang lalu | – |
-| 48 | **bitcoin** | 2 rb+ | 600% | 8 jam yang lalu | – |
-| 49 | **phnom penh crown** | 5 rb+ | 200% | 5 jam yang lalu | phnom penh crown vs gangwon, gangwon fc |
-| 50 | **find my audio twin** | 200+ | 100% | 1 jam yang lalu | spotify wrapped audio twin |
-| 51 | **al shabab vs al-ettifaq** | 1 rb+ | 600% | 4 jam yang lalu | – |
-| 52 | **persib bandung acl two** | 2 rb+ | 800% | 9 jam yang lalu | rcti live, teja paku alam |
-| 53 | **sgp** | 5 rb+ | 100% | 7 jam yang lalu | – |
-| 54 | **santos vs botafogo** | 5 rb+ | 900% | 18 jam yang lalu | – |
-| 55 | **sumsel united psms medan** | 2 rb+ | 400% | 2 jam yang lalu | sumsel united vs psms medan, psms medan |
-| 56 | **klasemen man city vs leeds** | 10 rb+ | 1.000% | 20 jam yang lalu | manchester city |
-| 57 | **fortuna sittard vs twente** | 10 rb+ | 1.000% | 23 jam yang lalu | – |
-| 58 | **rcti** | 2 rb+ | 300% | 5 jam yang lalu | – |
-| 59 | **zaki ubaidillah** | 500+ | 100% | 12 jam yang lalu | – |
-| 60 | **premier league** | 20 rb+ | 1.000% | 22 jam yang lalu | newcastle united f.c. vs manchester united f.c. standings, premier league games |
-| 61 | **la liga** | 20 rb+ | 1.000% | 22 jam yang lalu | – |
-| 62 | **cek pkh** | 2 rb+ | 500% | 8 jam yang lalu | – |
-| 63 | **fabio quartararo** | 100+ | 100% | 1 jam yang lalu | – |
-| 64 | **spain cup** | 100+ | 100% | 10 menit yang lalu | – |
-| 65 | **al-taawon vs abha** | 500+ | 500% | 3 jam yang lalu | – |
-| 66 | **adelaide united** | 2 rb+ | 300% | 13 jam yang lalu | – |
-| 67 | **arirang** | 500+ | 100% | 6 jam yang lalu | – |
-| 68 | **jokowi bertemu prabowo** | 2 rb+ | 500% | 10 jam yang lalu | prabowo bertemu jokowi |
-| 69 | **said abdullah** | 1 rb+ | 500% | 7 jam yang lalu | – |
-| 70 | **al shabab** | 500+ | 200% | 3 jam yang lalu | – |
-| 71 | **aparatur sipil negara** | 2 rb+ | 300% | 16 jam yang lalu | – |
-| 72 | **klasemen aston villa vs everton** | 5 rb+ | 1.000% | 19 jam yang lalu | – |
-| 73 | **omar berrada** | 1 rb+ | 100% | 12 jam yang lalu | – |
-| 74 | **klasemen liga inggris** | 20 rb+ | 1.000% | 21 jam yang lalu | hasil liga inggris, pertandingan liga inggris |
-| 75 | **semen padang** | 2 rb+ | 500% | 6 jam yang lalu | semen padang vs psps, semen padang fc |
-| 76 | **machida zelvia vs tampines** | 2 rb+ | 1.000% | 9 jam yang lalu | machida zelvia |
-| 77 | **muhammad rizieq shihab** | 2 rb+ | 300% | 19 jam yang lalu | rizieq shihab |
-| 78 | **shanghai shenhua vs svay rieng** | 2 rb+ | 500% | 8 jam yang lalu | shanghai shenhua, shanghai shenhua f.c. |
-| 79 | **penambangan emas** | 1 rb+ | 500% | 8 jam yang lalu | – |
-| 80 | **laliga** | 10 rb+ | 800% | 22 jam yang lalu | – |
-| 81 | **adelaide utd vs bgpu** | 2 rb+ | 700% | 9 jam yang lalu | klasemen adelaide united fc vs bg pathum united f.c., bg pathum united |
-| 82 | **al tawon** | 200+ | 200% | 2 jam yang lalu | – |
-| 83 | **epl** | 10 rb+ | 1.000% | 22 jam yang lalu | – |
-| 84 | **musim hujan** | 2 rb+ | 300% | 12 jam yang lalu | bmkg |
-| 85 | **tunjangan** | 1 rb+ | 200% | 11 jam yang lalu | kemendiktisaintek cpns 2026 |
-| 86 | **pelicans vs lakers** | 2 rb+ | 900% | 17 jam yang lalu | luka dončić |
-| 87 | **sestao vs villarreal** | 2 rb+ | 1.000% | 22 jam yang lalu | – |
-| 88 | **gempa hari ini** | 2 rb+ | 1.000% | 6 jam yang lalu | gempa, pusat gempa, gempa malam ini |
-| 89 | **como** | 10 rb+ | 1.000% | 22 jam yang lalu | – |
-| 90 | **fc barcelona vs atlético madrid standings** | 5 rb+ | 1.000% | 19 jam yang lalu | barca vs, fotmob |
-| 91 | **clippers vs timberwolves** | 2 rb+ | 600% | 14 jam yang lalu | bones hyland |
-| 92 | **fifa** | 1 rb+ | 100% | 16 jam yang lalu | – |
-| 93 | **barca** | 5 rb+ | 1.000% | 22 jam yang lalu | – |
-| 94 | **al wahda s.c.c. vs al wasl** | 500+ | 200% | 5 jam yang lalu | – |
-| 95 | **lion city sailors vs tai po** | 1 rb+ | 400% | 8 jam yang lalu | lion city sailors fc |
-| 96 | **real sociedad vs real madrid standings** | 5 rb+ | 900% | 22 jam yang lalu | real madrid c.f. |
-| 97 | **fc barcelona** | 5 rb+ | 600% | 21 jam yang lalu | barcelona fc |
-| 98 | **klasemen shanghai shenhua vs svay rieng** | 500+ | 300% | 6 jam yang lalu | – |
-| 99 | **adro** | 500+ | 300% | 6 jam yang lalu | – |
-| 100 | **udara** | 500+ | 100% | 6 jam yang lalu | – |
-| 101 | **pabrik** | 1 rb+ | 300% | 20 jam yang lalu | – |
-| 102 | **spurs vs raptors** | 1 rb+ | 300% | 17 jam yang lalu | – |
-| 103 | **burn nor blaze** | 1 rb+ | 100% | 14 jam yang lalu | – |
-| 104 | **singapore prize** | 500+ | 100% | 7 jam yang lalu | – |
-| 105 | **hari disabilitas internasional 2026** | 1 rb+ | 200% | 17 jam yang lalu | – |
-| 106 | **nobar terikat janji** | 1 rb+ | 300% | 12 jam yang lalu | – |
-| 107 | **fc barcelona vs atlético madrid** | 2 rb+ | 500% | 21 jam yang lalu | julián alvarez |
-| 108 | **76ers vs nuggets** | 2 rb+ | 700% | 18 jam yang lalu | – |
-| 109 | **liverpool f.c. vs sunderland a.f.c. standings** | 2 rb+ | 800% | 20 jam yang lalu | liverpool fc |
-| 110 | **chelsea f.c. vs crystal palace f.c. standings** | 2 rb+ | 600% | 20 jam yang lalu | chelsea f.c., chelsea fc, crystal palace f.c. |
-| 111 | **rumah** | 1 rb+ | 200% | 13 jam yang lalu | – |
-| 112 | **emas** | 2 rb+ | 400% | 16 jam yang lalu | – |
-| 113 | **jafar hidayatullah** | 500+ | 100% | 11 jam yang lalu | – |
-| 114 | **gta** | 1 rb+ | 300% | 10 jam yang lalu | – |
-| 115 | **man city** | 2 rb+ | 1.000% | 22 jam yang lalu | premier league table |
-| 116 | **al shamal** | 200+ | 100% | 4 jam yang lalu | – |
-| 117 | **brentford f.c. vs arsenal f.c. standings** | 2 rb+ | 1.000% | 20 jam yang lalu | arsenal f.c., arsenal fc |
-| 118 | **transjakarta** | 200+ | 100% | 12 jam yang lalu | – |
-| 119 | **hull city** | 2 rb+ | 800% | 22 jam yang lalu | nottingham forest, hull vs nottm forest |
-| 120 | **city** | 2 rb+ | 1.000% | 22 jam yang lalu | man city vs leeds united f.c. standings |
-| 121 | **arosa vs celta** | 1 rb+ | 500% | 22 jam yang lalu | – |
-| 122 | **bmkg gempa hari ini** | 1 rb+ | 900% | 6 jam yang lalu | gempa terkini |
-| 123 | **italia u-17 vs belgia u-17** | 200+ | 200% | 5 jam yang lalu | – |
-| 124 | **piala knvb** | 1 rb+ | 400% | 23 jam yang lalu | – |
-| 125 | **barcelona vs** | 2 rb+ | 1.000% | 21 jam yang lalu | – |
-| 126 | **bournemouth** | 2 rb+ | 1.000% | 22 jam yang lalu | – |
-| 127 | **klasemen bournemouth vs brighton & hove albion f.c.** | 2 rb+ | 500% | 20 jam yang lalu | afc bournemouth |
-| 128 | **djaka budi utama** | 1 rb+ | 200% | 17 jam yang lalu | – |
-| 129 | **macau** | 200+ | 50% | 1 jam yang lalu | – |
-| 130 | **kali progo** | 500+ | 300% | 12 jam yang lalu | – |
-| 131 | **premier league standings** | 2 rb+ | 800% | 21 jam yang lalu | epl standings |
-| 132 | **jonathan david** | 1 rb+ | 500% | 20 jam yang lalu | – |
-| 133 | **sscasn.bkn.go.id** | 200+ | 300% | 2 jam yang lalu | – |
-| 134 | **motogp valencia** | 500+ | 100% | 13 jam yang lalu | – |
-| 135 | **arda güler** | 1 rb+ | 300% | 22 jam yang lalu | – |
-| 136 | **laravel go** | 500+ | 100% | 16 jam yang lalu | – |
-| 137 | **lee kang-in** | 1 rb+ | 500% | 22 jam yang lalu | rangers |
-| 138 | **ditreskrimum polda jateng** | 500+ | 200% | 7 jam yang lalu | pt sha solo, pt sha |
-| 139 | **klasemen hull city vs nottingham forest** | 1 rb+ | 700% | 20 jam yang lalu | – |
-| 140 | **ajudan** | 1 rb+ | 100% | 15 jam yang lalu | ajudan jokowi |
-| 141 | **rosan roeslani** | 500+ | 200% | 12 jam yang lalu | prabowo new asia forum |
-| 142 | **real madrid** | 5 rb+ | 100% | 22 jam yang lalu | madrid vs sociedad |
-| 143 | **daging babi** | 200+ | 75% | 7 jam yang lalu | – |
-| 144 | **premier** | 1 rb+ | 400% | 22 jam yang lalu | – |
-| 145 | **2027** | 1 rb+ | 300% | 20 jam yang lalu | – |
-| 146 | **livescore** | 2 rb+ | 100% | 22 jam yang lalu | – |
-| 147 | **jadwal bioskop hari ini** | 500+ | 100% | 13 jam yang lalu | – |
-| 148 | **como vs** | 1 rb+ | 1.000% | 22 jam yang lalu | – |
-| 149 | **serie a brazil** | 1 rb+ | 400% | 17 jam yang lalu | – |
-| 150 | **palmeiras vs coritiba** | 500+ | 200% | 18 jam yang lalu | – |
-| 151 | **al shamal vs al arabi** | 100+ | 100% | 3 jam yang lalu | – |
-| 152 | **mata uang kripto** | 200+ | 100% | 5 jam yang lalu | – |
-| 153 | **dalam** | 500+ | 100% | 17 jam yang lalu | – |
-| 154 | **new england vs philadelphia union** | 1 rb+ | 400% | 18 jam yang lalu | new england revolution |
-| 155 | **star wars starfighter** | 500+ | 300% | 16 jam yang lalu | – |
-| 156 | **copa italia** | 500+ | 300% | 21 jam yang lalu | – |
-| 157 | **boca juniors vs platense** | 1 rb+ | 500% | 19 jam yang lalu | boca juniors |
-| 158 | **manchester united f.c.** | 2 rb+ | 300% | 20 jam yang lalu | – |
-| 159 | **slamet uliandi** | 500+ | 100% | 21 jam yang lalu | – |
-| 160 | **bmkg hari ini** | 200+ | 500% | 6 jam yang lalu | – |
-| 161 | **valentino rossi** | 500+ | 400% | 21 jam yang lalu | – |
-| 162 | **bochum vs augsburg** | 500+ | 200% | 22 jam yang lalu | – |
-| 163 | **celtics vs hornets** | 500+ | 100% | 17 jam yang lalu | – |
-| 164 | **mavericks vs magic** | 500+ | 100% | 16 jam yang lalu | – |
-| 165 | **dani pedrosa** | 200+ | 100% | 14 jam yang lalu | – |
-| 166 | **epl table** | 500+ | 300% | 20 jam yang lalu | – |
-| 167 | **flamengo vs chapecoense** | 500+ | 300% | 18 jam yang lalu | – |
-| 168 | **badan pusat statistik bps** | 200+ | 400% | 7 jam yang lalu | – |
-| 169 | **city vs** | 500+ | 700% | 22 jam yang lalu | – |
-| 170 | **persipura** | 200+ | 100% | 12 jam yang lalu | – |
-| 171 | **suns vs kings** | 200+ | 100% | 15 jam yang lalu | – |
-| 172 | **st. louis city vs lafc** | 500+ | 400% | 17 jam yang lalu | los angeles fc |
-| 173 | **san jose earthquakes** | 500+ | 200% | 14 jam yang lalu | sj earthquakes vs houston |
-| 174 | **cruzeiro vs internacional** | 500+ | 200% | 17 jam yang lalu | – |
-| 175 | **bucks vs knicks** | 200+ | 100% | 16 jam yang lalu | – |
-| 176 | **marco bezzecchi** | 200+ | 200% | 12 jam yang lalu | bagnaia |
-| 177 | **santos** | 500+ | 400% | 17 jam yang lalu | – |
-| 178 | **thunder vs nets** | 200+ | 100% | 15 jam yang lalu | – |
-| 179 | **club atlético de madrid** | 500+ | 600% | 20 jam yang lalu | – |
-| 180 | **berkshire hathaway warren buffett** | 500+ | 100% | 19 jam yang lalu | – |
-| 181 | **data sydney** | 200+ | 75% | 11 jam yang lalu | – |
-| 182 | **eyüpspor vs muş 1984 muşspor** | 100+ | 100% | 4 jam yang lalu | – |
-| 183 | **jayapura** | 200+ | 100% | 9 jam yang lalu | kerusuhan melanda papua hingga menewaskan enam orang termasuk polisi |
-| 184 | **tanggalan jawa desember 2026** | 200+ | 75% | 18 jam yang lalu | – |
-| 185 | **truk** | 500+ | 400% | 15 jam yang lalu | – |
-| 186 | **fc** | 500+ | 300% | 21 jam yang lalu | – |
-| 187 | **pl** | 500+ | 200% | 21 jam yang lalu | – |
-| 188 | **margarito kamis** | 200+ | 700% | 11 jam yang lalu | – |
-| 189 | **aston villa** | 1 rb+ | 1.000% | 20 jam yang lalu | everton |
-| 190 | **kontan** | 200+ | 100% | 18 jam yang lalu | – |
-| 191 | **pistons vs grizzlies** | 200+ | 200% | 17 jam yang lalu | – |
-| 192 | **moto3 musim 2026** | 200+ | 200% | 20 jam yang lalu | – |
-| 193 | **celtic** | 200+ | 500% | 22 jam yang lalu | dundee vs celtic |
-| 194 | **tentara nasional indonesia angkatan laut** | 200+ | 400% | 12 jam yang lalu | – |
-| 195 | **liga brasil** | 200+ | 100% | 17 jam yang lalu | – |
-| 196 | **flashscore** | 1 rb+ | 75% | 22 jam yang lalu | – |
-| 197 | **klasemen new england revolution vs philadelphia union** | 200+ | 600% | 15 jam yang lalu | – |
-| 198 | **harga hp samsung terbaru** | 200+ | 300% | 20 jam yang lalu | – |
-| 199 | **younes ebnoutalib** | 200+ | 200% | 18 jam yang lalu | – |
-| 200 | **bayer 04 leverkusen** | 500+ | 200% | 23 jam yang lalu | statistik leverkusen vs rb leipzig, bayern leverkusen |
-| 201 | **hermanto tanoko** | 200+ | 75% | 12 jam yang lalu | – |
-| 202 | **penyelundupan** | 100+ | 100% | 8 jam yang lalu | – |
-| 203 | **nilai tukar rupiah** | 200+ | 100% | 15 jam yang lalu | rupiah indonesia |
-| 204 | **manchester united vs newcastle** | 200+ | 100% | 20 jam yang lalu | – |
-| 205 | **dividen bbri 2026** | 200+ | 400% | 13 jam yang lalu | – |
-| 206 | **cherly juno** | 200+ | 200% | 14 jam yang lalu | suami |
-| 207 | **rare-earth element** | 100+ | 100% | 6 jam yang lalu | – |
-| 208 | **jadwal manchester united** | 200+ | 300% | 22 jam yang lalu | – |
-| 209 | **celsi** | 200+ | 100% | 22 jam yang lalu | – |
-| 210 | **bahia vs atletico mineiro** | 200+ | 100% | 17 jam yang lalu | – |
-| 211 | **direktorat jenderal bea dan cukai** | 200+ | 200% | 19 jam yang lalu | – |
-| 212 | **efootball** | 100+ | 100% | 10 jam yang lalu | – |
-| 213 | **tim nasional sepak bola u-20 indonesia** | 100+ | 200% | 6 jam yang lalu | – |
-| 214 | **statistik liga inggris** | 200+ | 200% | 20 jam yang lalu | – |
-| 215 | **como 1907** | 200+ | 300% | 20 jam yang lalu | – |
-| 216 | **barcelona vs atletico** | 200+ | 100% | 20 jam yang lalu | – |
-| 217 | **brighton** | 500+ | 1.000% | 20 jam yang lalu | – |
-| 218 | **yan diomande** | 200+ | 200% | 23 jam yang lalu | – |
-| 219 | **liga brazil** | 200+ | 200% | 17 jam yang lalu | – |
-| 220 | **diego simeone** | 200+ | 100% | 13 jam yang lalu | – |
-| 221 | **dortmund vs** | 200+ | 100% | 21 jam yang lalu | – |
-| 222 | **badan intelijen negara republik indonesia** | 100+ | 100% | 19 jam yang lalu | – |
-| 223 | **florian wirtz** | 200+ | 400% | 20 jam yang lalu | – |
-| 224 | **bragantino vs fluminense** | 100+ | 200% | 16 jam yang lalu | – |
-| 225 | **film bioskop hari ini** | 100+ | 100% | 13 jam yang lalu | – |
-| 226 | **olahraga** | 200+ | 100% | 20 jam yang lalu | – |
-| 227 | **bvb** | 100+ | 200% | 15 jam yang lalu | – |
-| 228 | **hasil coppa italia** | 100+ | 100% | 20 jam yang lalu | – |
-| 229 | **garnacho** | 100+ | 100% | 15 jam yang lalu | – |
-| 230 | **assane diao** | 200+ | 100% | 18 jam yang lalu | – |
-| 231 | **btcusd** | 100+ | 100% | 7 jam yang lalu | – |
-| 232 | **fortuna sittard** | 200+ | 400% | 20 jam yang lalu | – |
-| 233 | **rayo majadahonda vs mallorca** | 100+ | 300% | 19 jam yang lalu | – |
-| 234 | **lembaga penjamin simpanan** | 100+ | 100% | 18 jam yang lalu | – |
-| 235 | **nottingham forest fc** | 100+ | 100% | 21 jam yang lalu | – |
-| 236 | **bayer leverkusen vs rb leipzig** | 200+ | 100% | 23 jam yang lalu | – |
-| 237 | **aek athens** | 100+ | 300% | 23 jam yang lalu | – |
-| 238 | **vinícius júnior** | 200+ | 400% | 22 jam yang lalu | – |
-| 239 | **pada** | 200+ | 100% | 17 jam yang lalu | – |
-| 240 | **enzo fernández** | 100+ | 100% | 21 jam yang lalu | – |
-| 241 | **colo colo** | 100+ | 300% | 19 jam yang lalu | – |
-| 242 | **ziaire williams** | 100+ | 200% | 14 jam yang lalu | – |
-| 243 | **opm** | 100+ | 100% | 6 jam yang lalu | – |
-| 244 | **toluca vs cruz azul** | 100+ | 100% | 14 jam yang lalu | – |
-| 245 | **vasco vs vitória** | 100+ | 100% | 16 jam yang lalu | – |
-| 246 | **real** | 100+ | 300% | 23 jam yang lalu | – |
-| 247 | **atletico nacional** | 100+ | 100% | 14 jam yang lalu | – |
-| 248 | **koke** | 100+ | 50% | 20 jam yang lalu | – |
-| 249 | **fellipe jack** | 100+ | 100% | 18 jam yang lalu | – |
-| 250 | **gunung merapi** | 100+ | 200% | 19 jam yang lalu | – |
-| 251 | **jadwal bioskop** | 100+ | 100% | 8 jam yang lalu | – |
-| 252 | **freiburg vs** | 100+ | 200% | 23 jam yang lalu | – |
-| 253 | **swot** | 100+ | 75% | 18 jam yang lalu | – |
-| 254 | **live** | 100+ | 100% | 21 jam yang lalu | – |
-| 255 | **airbus a380** | 100+ | 50% | 22 jam yang lalu | – |
-| 256 | **hawks vs pacers** | 100+ | 100% | 14 jam yang lalu | – |
-| 257 | **pertandingan fc barcelona** | 100+ | 200% | 19 jam yang lalu | – |
-| 258 | **cremonese** | 100+ | 100% | 20 jam yang lalu | – |
-| 259 | **seorang** | 100+ | 100% | 17 jam yang lalu | – |
-| 260 | **lelang kpk** | 100+ | 75% | 12 jam yang lalu | – |
-| 261 | **yassir zabiri** | 100+ | 200% | 19 jam yang lalu | – |
-| 262 | **joshua zirkzee** | 100+ | 50% | 20 jam yang lalu | – |
+| 1 | **klasemen fc barcelona vs atlético madrid** | 100 rb+ | 1.000% | 23 jam yang lalu | liga spanyol, hasil liga spanyol, klasemen liga spanyol |
+| 2 | **klasemen newcastle vs manchester united f.c.** | 100 rb+ | 1.000% | 23 jam yang lalu | mu, manchester united, mu vs |
+| 3 | **juventus vs sassuolo** | 5 rb+ | 1.000% | 11 jam yang lalu | italy cup |
+| 4 | **klasemen brentford vs arsenal** | 20 rb+ | 1.000% | 22 jam yang lalu | arsenal, arsenal vs, live bola |
+| 5 | **tottenham vs fulham** | 5 rb+ | 1.000% | 13 jam yang lalu | tottenham, spurs vs fulham, fulham |
+| 6 | **atlético paso vs sevilla** | 5 rb+ | 1.000% | 2 jam yang lalu | sevilla, sevilla vs |
+| 7 | **ajax vs den bosch** | 2 rb+ | 1.000% | 1 jam yang lalu | – |
+| 8 | **airlangga hartarto** | 10 rb+ | 1.000% | 14 jam yang lalu | – |
+| 9 | **darurat** | 5 rb+ | 1.000% | 8 jam yang lalu | – |
+| 10 | **banjir di provinsi riau bagian tengah** | 5 rb+ | 600% | 14 jam yang lalu | – |
+| 11 | **getafe** | 2 rb+ | 1.000% | 2 jam yang lalu | getafe vs, real avila |
+| 12 | **btc usd** | 5 rb+ | 600% | 10 jam yang lalu | bitcoin, btc to usd, btc to idr |
+| 13 | **sjafrie sjamsoeddin** | 2 rb+ | 600% | 10 jam yang lalu | jayapura |
+| 14 | **al hilal** | 1 rb+ | 1.000% | 2 jam yang lalu | alhilal |
+| 15 | **jokowi** | 2 rb+ | 200% | 9 jam yang lalu | – |
+| 16 | **film pengabdi setan 3** | 1 rb+ | 500% | 4 jam yang lalu | – |
+| 17 | **btc** | 2 rb+ | 600% | 10 jam yang lalu | bitcoin hari ini |
+| 18 | **jokowi bertemu prabowo** | 2 rb+ | 500% | 12 jam yang lalu | prabowo bertemu jokowi |
+| 19 | **malaga** | 500+ | 500% | 3 jam yang lalu | – |
+| 20 | **video viral** | 500+ | 700% | 1 jam yang lalu | – |
+| 21 | **infinity vision** | 1 rb+ | 300% | 6 jam yang lalu | doomsday release date, avengers doomsday |
+| 22 | **jaén vs valencia** | 200+ | 1.000% | 10 menit yang lalu | – |
+| 23 | **real zaragoza** | 500+ | 100% | 5 jam yang lalu | – |
+| 24 | **klasemen al ahli doha vs al sadd** | 500+ | 600% | 2 jam yang lalu | al sadd |
+| 25 | **roda jc** | 500+ | 100% | 4 jam yang lalu | – |
+| 26 | **juventus** | 500+ | 1.000% | 30 menit yang lalu | – |
+| 27 | **utrecht** | 500+ | 200% | 3 jam yang lalu | – |
+| 28 | **arirang** | 500+ | 100% | 8 jam yang lalu | – |
+| 29 | **servette** | 200+ | 200% | 3 jam yang lalu | – |
+| 30 | **sumsel united psms medan** | 2 rb+ | 400% | 4 jam yang lalu | sumsel united vs psms medan, psms medan |
+| 31 | **piala spanyol** | 200+ | 200% | 2 jam yang lalu | – |
+| 32 | **klasemen chelsea vs crystal palace** | 20 rb+ | 1.000% | 23 jam yang lalu | crystal palace |
+| 33 | **klasemen liverpool vs sunderland** | 20 rb+ | 1.000% | 23 jam yang lalu | bradley barcola |
+| 34 | **emmen vs utrecht** | 500+ | 200% | 2 jam yang lalu | piala knvb |
+| 35 | **osasuna** | 200+ | 500% | 1 jam yang lalu | – |
+| 36 | **spain cup** | 200+ | 200% | 2 jam yang lalu | – |
+| 37 | **nordsjaelland** | 200+ | 300% | 1 jam yang lalu | – |
+| 38 | **göztepe vs erciyes 38** | 200+ | 300% | 2 jam yang lalu | – |
+| 39 | **pencairan bsu** | 10 rb+ | 800% | 11 jam yang lalu | kapan bsu cair, cek bsu 2026 |
+| 40 | **spurs vs raptors** | 1 rb+ | 300% | 19 jam yang lalu | – |
+| 41 | **cd coria** | 200+ | 100% | 3 jam yang lalu | – |
+| 42 | **kapolres bengkayang** | 2 rb+ | 400% | 6 jam yang lalu | polres bengkayang, bengkayang |
+| 43 | **dinamo zagreb** | 1 rb+ | 300% | 3 jam yang lalu | rijeka vs dinamo zagreb |
+| 44 | **santos vs botafogo** | 5 rb+ | 900% | 20 jam yang lalu | – |
+| 45 | **fabio quartararo** | 200+ | 75% | 3 jam yang lalu | – |
+| 46 | **al ahli vs al sadd** | 1 rb+ | 900% | 5 jam yang lalu | – |
+| 47 | **klasemen man city vs leeds** | 10 rb+ | 1.000% | 22 jam yang lalu | hasil liga inggris terbaru hari ini, erling haaland |
+| 48 | **find my audio twin** | 200+ | 75% | 3 jam yang lalu | spotify wrapped audio twin |
+| 49 | **phnom penh crown** | 5 rb+ | 200% | 7 jam yang lalu | phnom penh crown vs gangwon, gangwon fc |
+| 50 | **al shabab vs al-ettifaq** | 2 rb+ | 600% | 6 jam yang lalu | al shabab |
+| 51 | **sgp** | 5 rb+ | 100% | 9 jam yang lalu | – |
+| 52 | **juventus vs** | 100+ | 200% | 10 menit yang lalu | – |
+| 53 | **adelaide united** | 2 rb+ | 300% | 15 jam yang lalu | adelaide utd vs bgpu |
+| 54 | **doomsday** | 1 rb+ | 200% | 3 jam yang lalu | – |
+| 55 | **aparatur sipil negara** | 2 rb+ | 300% | 18 jam yang lalu | tunjangan |
+| 56 | **cinema xxi** | 1 rb+ | 100% | 14 jam yang lalu | xxi cinema, cinema 21, jadwal xxi |
+| 57 | **cek pkh** | 2 rb+ | 500% | 10 jam yang lalu | – |
+| 58 | **rcti** | 2 rb+ | 300% | 7 jam yang lalu | – |
+| 59 | **al-jazira vs al ain** | 1 rb+ | 500% | 5 jam yang lalu | al wasl |
+| 60 | **persib bandung acl two** | 2 rb+ | 700% | 11 jam yang lalu | rcti live, teja paku alam |
+| 61 | **dune** | 500+ | 100% | 10 jam yang lalu | – |
+| 62 | **klasemen aston villa vs everton** | 5 rb+ | 1.000% | 21 jam yang lalu | – |
+| 63 | **newcastle united f.c. vs manchester united f.c. standings** | 10 rb+ | 1.000% | 22 jam yang lalu | man utd, man united |
+| 64 | **klasemen liga inggris** | 20 rb+ | 1.000% | 23 jam yang lalu | hasil liga inggris, liga inggris klasemen |
+| 65 | **said abdullah** | 1 rb+ | 500% | 9 jam yang lalu | – |
+| 66 | **guardian** | 1 rb+ | 100% | 15 jam yang lalu | – |
+| 67 | **muhammad rizieq shihab** | 2 rb+ | 300% | 21 jam yang lalu | rizieq shihab |
+| 68 | **omar berrada** | 1 rb+ | 100% | 14 jam yang lalu | – |
+| 69 | **cherly juno** | 200+ | 100% | 16 jam yang lalu | suami |
+| 70 | **brasil u-17 vs maroko u-17** | 500+ | 200% | 5 jam yang lalu | – |
+| 71 | **al-taawon vs abha** | 500+ | 500% | 5 jam yang lalu | – |
+| 72 | **machida zelvia vs tampines** | 2 rb+ | 1.000% | 11 jam yang lalu | machida zelvia |
+| 73 | **shanghai shenhua vs svay rieng** | 2 rb+ | 500% | 10 jam yang lalu | shanghai shenhua, shanghai shenhua f.c. |
+| 74 | **penambangan emas** | 1 rb+ | 500% | 10 jam yang lalu | – |
+| 75 | **pelicans vs lakers** | 2 rb+ | 900% | 19 jam yang lalu | luka dončić |
+| 76 | **semen padang** | 2 rb+ | 500% | 8 jam yang lalu | semen padang vs psps, semen padang fc |
+| 77 | **musim hujan** | 2 rb+ | 300% | 14 jam yang lalu | bmkg |
+| 78 | **tim nasional u-17 spanyol vs republik irlandia u-17** | 200+ | 200% | 4 jam yang lalu | – |
+| 79 | **tix** | 500+ | 100% | 15 jam yang lalu | – |
+| 80 | **konami** | 1 rb+ | 100% | 12 jam yang lalu | – |
+| 81 | **fc barcelona vs atlético madrid standings** | 5 rb+ | 1.000% | 21 jam yang lalu | barca vs |
+| 82 | **piala dunia u-17** | 500+ | 100% | 4 jam yang lalu | – |
+| 83 | **clippers vs timberwolves** | 2 rb+ | 600% | 16 jam yang lalu | – |
+| 84 | **aris limassol** | 200+ | 100% | 3 jam yang lalu | – |
+| 85 | **fifa** | 1 rb+ | 100% | 18 jam yang lalu | – |
+| 86 | **zaki ubaidillah** | 500+ | 100% | 14 jam yang lalu | – |
+| 87 | **gempa hari ini** | 2 rb+ | 1.000% | 8 jam yang lalu | gempa, pusat gempa, gempa malam ini |
+| 88 | **badan pusat statistik bps** | 200+ | 300% | 9 jam yang lalu | – |
+| 89 | **fc barcelona** | 5 rb+ | 600% | 23 jam yang lalu | barcelona fc |
+| 90 | **levski sofia** | 200+ | 100% | 3 jam yang lalu | – |
+| 91 | **omonia nicosia** | 100+ | 100% | 2 jam yang lalu | – |
+| 92 | **hapoel beer sheva** | 100+ | 200% | 1 jam yang lalu | – |
+| 93 | **nk celje** | 200+ | 100% | 3 jam yang lalu | – |
+| 94 | **pabrik** | 1 rb+ | 300% | 22 jam yang lalu | – |
+| 95 | **lion city sailors vs tai po** | 1 rb+ | 400% | 10 jam yang lalu | – |
+| 96 | **al wahda s.c.c. vs al wasl** | 500+ | 200% | 7 jam yang lalu | – |
+| 97 | **fc barcelona vs atlético madrid** | 2 rb+ | 500% | 23 jam yang lalu | julián alvarez |
+| 98 | **burn nor blaze** | 1 rb+ | 100% | 16 jam yang lalu | – |
+| 99 | **al tawon** | 200+ | 200% | 4 jam yang lalu | – |
+| 100 | **hari disabilitas internasional 2026** | 1 rb+ | 200% | 19 jam yang lalu | – |
+| 101 | **adro** | 500+ | 300% | 8 jam yang lalu | – |
+| 102 | **klasemen shanghai shenhua vs svay rieng** | 500+ | 300% | 8 jam yang lalu | – |
+| 103 | **nobar terikat janji** | 1 rb+ | 300% | 14 jam yang lalu | – |
+| 104 | **76ers vs nuggets** | 2 rb+ | 700% | 20 jam yang lalu | – |
+| 105 | **liverpool f.c. vs sunderland a.f.c. standings** | 2 rb+ | 800% | 22 jam yang lalu | liverpool fc |
+| 106 | **udara** | 500+ | 100% | 8 jam yang lalu | – |
+| 107 | **singapore prize** | 500+ | 100% | 9 jam yang lalu | – |
+| 108 | **emas** | 2 rb+ | 400% | 18 jam yang lalu | – |
+| 109 | **rumah** | 1 rb+ | 200% | 15 jam yang lalu | – |
+| 110 | **brentford f.c. vs arsenal f.c. standings** | 2 rb+ | 1.000% | 22 jam yang lalu | arsenal f.c., arsenal fc |
+| 111 | **chelsea f.c. vs crystal palace f.c. standings** | 2 rb+ | 600% | 22 jam yang lalu | crystal palace f.c. |
+| 112 | **al ahli doha** | 200+ | 100% | 3 jam yang lalu | – |
+| 113 | **jafar hidayatullah** | 500+ | 100% | 13 jam yang lalu | – |
+| 114 | **gta** | 1 rb+ | 300% | 12 jam yang lalu | rockstar games |
+| 115 | **barcelona vs** | 2 rb+ | 1.000% | 23 jam yang lalu | – |
+| 116 | **klasemen bournemouth vs brighton & hove albion f.c.** | 2 rb+ | 500% | 22 jam yang lalu | afc bournemouth |
+| 117 | **djaka budi utama** | 1 rb+ | 200% | 19 jam yang lalu | – |
+| 118 | **premier league standings** | 2 rb+ | 800% | 23 jam yang lalu | epl standings |
+| 119 | **bmkg gempa hari ini** | 1 rb+ | 900% | 8 jam yang lalu | gempa terkini |
+| 120 | **transjakarta** | 200+ | 100% | 14 jam yang lalu | – |
+| 121 | **jonathan david** | 1 rb+ | 500% | 22 jam yang lalu | – |
+| 122 | **kali progo** | 500+ | 300% | 14 jam yang lalu | – |
+| 123 | **piala turki** | 100+ | 50% | 2 jam yang lalu | – |
+| 124 | **ova emilia** | 1 rb+ | 200% | 22 jam yang lalu | joko widodo |
+| 125 | **italia u-17 vs belgia u-17** | 200+ | 200% | 7 jam yang lalu | – |
+| 126 | **al shamal** | 200+ | 100% | 6 jam yang lalu | – |
+| 127 | **laravel go** | 500+ | 100% | 18 jam yang lalu | – |
+| 128 | **klasemen hull city vs nottingham forest** | 1 rb+ | 700% | 22 jam yang lalu | – |
+| 129 | **motogp valencia** | 500+ | 100% | 15 jam yang lalu | – |
+| 130 | **ajudan** | 1 rb+ | 100% | 17 jam yang lalu | ajudan jokowi |
+| 131 | **ditreskrimum polda jateng** | 500+ | 200% | 9 jam yang lalu | pt sha solo, pt sha |
+| 132 | **rosan roeslani** | 500+ | 200% | 14 jam yang lalu | prabowo new asia forum |
+| 133 | **mata uang kripto** | 200+ | 100% | 7 jam yang lalu | – |
+| 134 | **2027** | 1 rb+ | 300% | 22 jam yang lalu | – |
+| 135 | **serie a brazil** | 1 rb+ | 400% | 19 jam yang lalu | – |
+| 136 | **palmeiras vs coritiba** | 500+ | 200% | 20 jam yang lalu | – |
+| 137 | **jadwal bioskop hari ini** | 500+ | 100% | 15 jam yang lalu | – |
+| 138 | **new england vs philadelphia union** | 1 rb+ | 400% | 20 jam yang lalu | new england revolution |
+| 139 | **copa italia** | 500+ | 300% | 23 jam yang lalu | – |
+| 140 | **dalam** | 500+ | 100% | 19 jam yang lalu | – |
+| 141 | **manchester united f.c.** | 2 rb+ | 300% | 22 jam yang lalu | – |
+| 142 | **star wars starfighter** | 500+ | 300% | 18 jam yang lalu | – |
+| 143 | **boca juniors vs platense** | 1 rb+ | 500% | 21 jam yang lalu | boca juniors |
+| 144 | **daging babi** | 200+ | 75% | 9 jam yang lalu | – |
+| 145 | **slamet uliandi** | 500+ | 100% | 23 jam yang lalu | – |
+| 146 | **valentino rossi** | 500+ | 400% | 23 jam yang lalu | – |
+| 147 | **sscasn.bkn.go.id** | 200+ | 300% | 4 jam yang lalu | – |
+| 148 | **celtics vs hornets** | 500+ | 100% | 19 jam yang lalu | – |
+| 149 | **mavericks vs magic** | 500+ | 100% | 18 jam yang lalu | – |
+| 150 | **dani pedrosa** | 500+ | 100% | 16 jam yang lalu | – |
+| 151 | **epl table** | 500+ | 300% | 22 jam yang lalu | – |
+| 152 | **flamengo vs chapecoense** | 500+ | 300% | 20 jam yang lalu | – |
+| 153 | **macau** | 200+ | 50% | 3 jam yang lalu | – |
+| 154 | **bmkg hari ini** | 200+ | 500% | 8 jam yang lalu | – |
+| 155 | **suns vs kings** | 200+ | 100% | 17 jam yang lalu | – |
+| 156 | **st. louis city vs lafc** | 500+ | 400% | 19 jam yang lalu | los angeles fc |
+| 157 | **persipura** | 200+ | 100% | 14 jam yang lalu | – |
+| 158 | **al shamal vs al arabi** | 100+ | 100% | 5 jam yang lalu | – |
+| 159 | **bucks vs knicks** | 200+ | 100% | 18 jam yang lalu | – |
+| 160 | **cruzeiro vs internacional** | 500+ | 200% | 19 jam yang lalu | – |
+| 161 | **man city vs leeds united f.c. standings** | 500+ | 300% | 22 jam yang lalu | manchester city vs leeds united, sports |
+| 162 | **santos** | 500+ | 400% | 19 jam yang lalu | – |
+| 163 | **club atlético de madrid** | 500+ | 600% | 22 jam yang lalu | – |
+| 164 | **thunder vs nets** | 200+ | 100% | 17 jam yang lalu | – |
+| 165 | **lion city sailors fc** | 200+ | 100% | 9 jam yang lalu | – |
+| 166 | **berkshire hathaway warren buffett** | 500+ | 100% | 21 jam yang lalu | – |
+| 167 | **marco bezzecchi** | 200+ | 200% | 14 jam yang lalu | bagnaia |
+| 168 | **fc** | 500+ | 300% | 23 jam yang lalu | – |
+| 169 | **truk** | 500+ | 400% | 17 jam yang lalu | – |
+| 170 | **tanggalan jawa desember 2026** | 200+ | 75% | 20 jam yang lalu | – |
+| 171 | **pl** | 500+ | 200% | 23 jam yang lalu | – |
+| 172 | **aston villa** | 1 rb+ | 1.000% | 22 jam yang lalu | everton |
+| 173 | **data sydney** | 200+ | 75% | 13 jam yang lalu | – |
+| 174 | **kontan** | 200+ | 100% | 20 jam yang lalu | – |
+| 175 | **margarito kamis** | 200+ | 700% | 13 jam yang lalu | – |
+| 176 | **pistons vs grizzlies** | 200+ | 200% | 19 jam yang lalu | – |
+| 177 | **moto3 musim 2026** | 200+ | 200% | 22 jam yang lalu | – |
+| 178 | **san jose earthquakes** | 200+ | 200% | 16 jam yang lalu | – |
+| 179 | **premier league table** | 500+ | 100% | 22 jam yang lalu | – |
+| 180 | **sj earthquakes vs houston** | 200+ | 200% | 16 jam yang lalu | – |
+| 181 | **eyüpspor vs muş 1984 muşspor** | 100+ | 100% | 6 jam yang lalu | – |
+| 182 | **tentara nasional indonesia angkatan laut** | 200+ | 400% | 14 jam yang lalu | – |
+| 183 | **liga brasil** | 200+ | 100% | 19 jam yang lalu | – |
+| 184 | **harga hp samsung terbaru** | 200+ | 300% | 22 jam yang lalu | – |
+| 185 | **klasemen new england revolution vs philadelphia union** | 200+ | 600% | 17 jam yang lalu | – |
+| 186 | **younes ebnoutalib** | 200+ | 200% | 20 jam yang lalu | – |
+| 187 | **bioskop** | 100+ | 100% | 9 jam yang lalu | – |
+| 188 | **manchester united vs newcastle** | 200+ | 100% | 22 jam yang lalu | – |
+| 189 | **nilai tukar rupiah** | 200+ | 100% | 17 jam yang lalu | rupiah indonesia |
+| 190 | **hermanto tanoko** | 200+ | 75% | 14 jam yang lalu | – |
+| 191 | **dividen bbri 2026** | 200+ | 400% | 15 jam yang lalu | – |
+| 192 | **direktorat jenderal bea dan cukai** | 200+ | 200% | 21 jam yang lalu | – |
+| 193 | **penyelundupan** | 100+ | 100% | 10 jam yang lalu | – |
+| 194 | **bahia vs atletico mineiro** | 200+ | 100% | 19 jam yang lalu | – |
+| 195 | **statistik liga inggris** | 200+ | 200% | 22 jam yang lalu | – |
+| 196 | **statistik la liga** | 200+ | 600% | 21 jam yang lalu | – |
+| 197 | **como 1907** | 200+ | 300% | 22 jam yang lalu | – |
+| 198 | **efootball** | 100+ | 100% | 12 jam yang lalu | – |
+| 199 | **rare-earth element** | 100+ | 100% | 8 jam yang lalu | – |
+| 200 | **barcelona vs atletico** | 200+ | 100% | 22 jam yang lalu | – |
+| 201 | **brighton** | 500+ | 1.000% | 22 jam yang lalu | – |
+| 202 | **tim nasional sepak bola u-20 indonesia** | 100+ | 200% | 8 jam yang lalu | – |
+| 203 | **bones hyland** | 100+ | 200% | 13 jam yang lalu | – |
+| 204 | **liga brazil** | 200+ | 200% | 19 jam yang lalu | – |
+| 205 | **film bioskop hari ini** | 200+ | 100% | 15 jam yang lalu | jadwal bioskop |
+| 206 | **diego simeone** | 200+ | 100% | 15 jam yang lalu | – |
+| 207 | **dortmund vs** | 200+ | 100% | 23 jam yang lalu | – |
+| 208 | **badan intelijen negara republik indonesia** | 100+ | 100% | 21 jam yang lalu | – |
+| 209 | **florian wirtz** | 200+ | 400% | 22 jam yang lalu | – |
+| 210 | **bragantino vs fluminense** | 100+ | 200% | 18 jam yang lalu | – |
+| 211 | **olahraga** | 200+ | 100% | 22 jam yang lalu | – |
+| 212 | **hasil coppa italia** | 100+ | 100% | 22 jam yang lalu | – |
+| 213 | **bvb** | 100+ | 200% | 17 jam yang lalu | – |
+| 214 | **garnacho** | 100+ | 100% | 17 jam yang lalu | – |
+| 215 | **assane diao** | 200+ | 100% | 20 jam yang lalu | – |
+| 216 | **fortuna sittard** | 200+ | 400% | 22 jam yang lalu | – |
+| 217 | **hull vs nottm forest** | 200+ | 100% | 22 jam yang lalu | – |
+| 218 | **kemendiktisaintek cpns 2026** | 200+ | 75% | 17 jam yang lalu | – |
+| 219 | **rayo majadahonda vs mallorca** | 100+ | 300% | 21 jam yang lalu | – |
+| 220 | **lembaga penjamin simpanan** | 100+ | 100% | 20 jam yang lalu | – |
+| 221 | **nottingham forest fc** | 100+ | 100% | 23 jam yang lalu | – |
+| 222 | **btcusd** | 100+ | 100% | 9 jam yang lalu | – |
+| 223 | **pada** | 200+ | 100% | 19 jam yang lalu | – |
+| 224 | **enzo fernández** | 100+ | 100% | 23 jam yang lalu | – |
+| 225 | **colo colo** | 100+ | 300% | 21 jam yang lalu | – |
+| 226 | **ziaire williams** | 100+ | 200% | 16 jam yang lalu | – |
+| 227 | **vasco vs vitória** | 100+ | 100% | 18 jam yang lalu | – |
+| 228 | **toluca vs cruz azul** | 100+ | 100% | 16 jam yang lalu | – |
+| 229 | **koke** | 100+ | 50% | 22 jam yang lalu | – |
+| 230 | **atletico nacional** | 100+ | 100% | 16 jam yang lalu | – |
+| 231 | **fellipe jack** | 100+ | 100% | 20 jam yang lalu | – |
+| 232 | **opm** | 100+ | 100% | 8 jam yang lalu | – |
+| 233 | **gunung merapi** | 100+ | 200% | 21 jam yang lalu | – |
+| 234 | **swot** | 100+ | 75% | 20 jam yang lalu | – |
+| 235 | **live** | 100+ | 100% | 23 jam yang lalu | – |
+| 236 | **hawks vs pacers** | 100+ | 100% | 16 jam yang lalu | – |
+| 237 | **pertandingan fc barcelona** | 100+ | 200% | 21 jam yang lalu | – |
+| 238 | **cremonese** | 100+ | 100% | 22 jam yang lalu | – |
+| 239 | **seorang** | 100+ | 100% | 19 jam yang lalu | – |
+| 240 | **lelang kpk** | 100+ | 75% | 14 jam yang lalu | – |
+| 241 | **yassir zabiri** | 100+ | 200% | 21 jam yang lalu | – |
+| 242 | **joshua zirkzee** | 100+ | 50% | 22 jam yang lalu | – |
 
 ## 📖 Keterangan Kolom
 
